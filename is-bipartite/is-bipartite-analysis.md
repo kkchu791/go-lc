@@ -1,5 +1,5 @@
 # Intuition
-no idea, it requires sort of tracking what the u was compared to its neighbors and the neighbors should be an alternative to u.
+it requires sort of tracking what the u was compared to its neighbors and the neighbors should be an alternative to u.
 
 # Approach
 DFS with a color tracking
