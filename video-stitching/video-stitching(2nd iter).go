@@ -2,20 +2,16 @@ package videostitching
 
 import (
 	"cmp"
-	"fmt"
 	"slices"
 )
 
 func videoStitching2(clips [][]int, time int) int {
 	//let sort clips by start time
-
 	slices.SortFunc(clips, func(a, b []int) int {
 		aStart := a[0]
 		bStart := b[0]
 		return cmp.Compare(aStart, bStart)
 	})
-
-	fmt.Println(clips, "clips")
 
 	count := 0
 	end := 0
@@ -34,5 +30,5 @@ func videoStitching2(clips [][]int, time int) int {
 		end = far
 		count++
 	}
-
+	return count
 }
